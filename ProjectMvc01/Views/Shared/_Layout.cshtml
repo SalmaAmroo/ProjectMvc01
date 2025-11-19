@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+</head>
+<body>
+    
+        <div class="m-5">
+            @*Start Header*@
+            <center>
+                <!--Make Button For Page & Link It-->
+                <a href="/Home/Index" class="btn btn-primary">Home</a>
+                <a href="/Home/AboutUs" class="btn btn-success ">About Us</a>
+                <a href="/Home/ContactUs" class="btn btn-danger ">Contact Us</a>
+                <a href="/Home/Privacy" class="btn btn-warning">Privacy</a>
+            </center>
+            @*End Header*@
+
+
+    </div>
+    <div>
+        @RenderBody()
+
+    </div>
+
+    @*Start Footer*@
+    <div class="m-5 ">
+        <center>
+            <p>
+                CopyRight &copy; Route @DateTime.Now.Year
+            </p>
+        </center>
+
+    </div>
+    @*End Header*@
+</body>
+</html>
